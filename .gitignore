@@ -1,0 +1,25 @@
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Downloaded model weights (large files - re-downloaded automatically)
+*.pt
+
+# Output images (regenerated each run)
+outputs/*.jpg
+outputs/*.png
+!outputs/.gitkeep
+
+# OS junk files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
